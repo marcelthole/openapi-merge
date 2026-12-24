@@ -15,18 +15,18 @@ jobs:
     strategy:
       matrix:
         include:
-          - php-version: "8.1"
+          - php-version: "8.2"
             composer-deps: lowest
-          - php-version: "8.1"
-            composer-deps: latest
-            with-cs-check: true
           - php-version: "8.2"
             composer-deps: latest
+            with-cs-check: true
           - php-version: "8.3"
             composer-deps: latest
           - php-version: "8.4"
             composer-deps: latest
           - php-version: "8.5"
+            composer-deps: latest
+          - php-version: "8.6"
             composer-deps: latest
     steps:
       - name: "Checkout"
